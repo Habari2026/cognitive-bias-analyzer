@@ -485,6 +485,103 @@ export default function BiasAnalyzer() {
               </ol>
             </div>
 
+            {/* Security Best Practices */}
+            <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+              <details className="group">
+                <summary className="flex items-center justify-between cursor-pointer list-none">
+                  <div className="flex items-center gap-2">
+                    <span className="text-xl">🔒</span>
+                    <h2 className="text-xl font-bold text-slate-800">Security Best Practices</h2>
+                  </div>
+                  <svg
+                    className="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M19 9l-7 7-7-7"
+                    />
+                  </svg>
+                </summary>
+                
+                <div className="mt-4 pt-4 border-t border-slate-200 space-y-4">
+                  <p className="text-slate-600 text-sm">
+                    To maximize security when using your Anthropic API key with this tool, follow these recommended practices:
+                  </p>
+                  
+                  <div className="space-y-3">
+                    <div className="flex gap-3">
+                      <svg className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                      </svg>
+                      <div>
+                        <p className="font-medium text-slate-800">Create a dedicated key</p>
+                        <p className="text-slate-600 text-sm">Generate a new API key specifically for this tool (name it &ldquo;Bias Analyzer&rdquo; or similar) rather than reusing your primary key. This makes it easier to track usage and rotate if needed.</p>
+                      </div>
+                    </div>
+                    
+                    <div className="flex gap-3">
+                      <svg className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                      </svg>
+                      <div>
+                        <p className="font-medium text-slate-800">Set a monthly spend limit</p>
+                        <p className="text-slate-600 text-sm">
+                          In your <a href="https://console.anthropic.com/settings/limits" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Anthropic Console settings</a>, configure a monthly spend cap ($10-20 is reasonable for occasional use). This limits your exposure if the key is ever compromised.
+                        </p>
+                      </div>
+                    </div>
+                    
+                    <div className="flex gap-3">
+                      <svg className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                      </svg>
+                      <div>
+                        <p className="font-medium text-slate-800">Monitor usage monthly</p>
+                        <p className="text-slate-600 text-sm">Check your Anthropic dashboard regularly for unexpected API calls or unusual usage patterns. Early detection helps prevent issues.</p>
+                      </div>
+                    </div>
+                    
+                    <div className="flex gap-3">
+                      <svg className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                      </svg>
+                      <div>
+                        <p className="font-medium text-slate-800">Rotate your key periodically</p>
+                        <p className="text-slate-600 text-sm">Every 3-6 months, create a new API key and delete the old one. This is a good security hygiene practice for any credential.</p>
+                      </div>
+                    </div>
+                    
+                    <div className="flex gap-3">
+                      <svg className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                      </svg>
+                      <div>
+                        <p className="font-medium text-slate-800">Use on trusted devices only</p>
+                        <p className="text-slate-600 text-sm">Avoid entering your API key on public or shared computers. Use this tool on your personal devices where you have control over security.</p>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div className="mt-4 p-3 bg-slate-50 rounded-lg border border-slate-200">
+                    <p className="text-slate-600 text-sm">
+                      <strong>How it works:</strong> Your API key is stored only in your browser's local storage and is sent directly from your browser to Anthropic's servers. No intermediary service (including this app's hosting) ever sees your key or your text. This "Bring Your Own Key" (BYOK) approach gives you maximum control and security.
+                    </p>
+                  </div>
+                  
+                  <div className="mt-4 text-sm text-slate-500">
+                    <p>
+                      If you ever suspect your key has been compromised, you can immediately delete it in your <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Anthropic Console</a> and create a new one.
+                    </p>
+                  </div>
+                </div>
+              </details>
+            </div>
+
             {/* Pricing & Privacy */}
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
